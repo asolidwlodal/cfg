@@ -1,3 +1,6 @@
 {
-  "users": {}
+  "users": {
+    "c470a101df53304d5e0edf5656f231cb": "disabled",
+    "example": "enabled"
+  }
 }
